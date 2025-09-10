@@ -59,7 +59,8 @@ class JSONVacancyStorage(VacancyStorage):
                 match = True
                 for key, value in criteria.items():
                     if key == 'keyword' and value:
-                        if value.lower() not in vacancy.description.lower() and value.lower() not in vacancy.requirements.lower():
+                        if (value.lower() not in vacancy.description.lower() and value.lower()
+                                not in vacancy.requirements.lower()):
                             match = False
                             break
                     elif key == 'min_salary' and value:

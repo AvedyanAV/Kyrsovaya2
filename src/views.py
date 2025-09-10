@@ -1,4 +1,3 @@
-
 from typing import List
 from src.hh_api import Vacancy, VacancyAPI
 from src.file_json import VacancyStorage
